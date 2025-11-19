@@ -1,0 +1,55 @@
+html,body{
+    margin: 0;
+    background: white;
+    height: 100%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 10pt;
+
+}
+header 
+{
+    height: 50px;
+    background:  blue;
+    line-height: 50px;
+    color: white;
+    font-size: 14pt;
+    font-weight: bold;
+
+}
+footer{
+    height: 30px;
+    line-height: 30px;
+    background: blue;
+    color: white;
+    font-size: 8pt;
+    text-align: center;
+}
+section{
+    height: calc(100% - 80px);
+    overflow: auto;
+}
+section table {
+    border-collapse:collapse;
+    width: 100%;
+    text-align: center;
+}
+section table thead{
+    background: rgb(218, 216, 216);
+    position: sticky;
+    top: 0;
+    
+}
+section table tr{
+    height: 30px;
+
+}
+section table tr th,
+section table tr td{
+    
+    border: 10x solid #000;
+}
+section table tr:nth-child(even)
+{
+    background: #f2f4f6;
+}
+
